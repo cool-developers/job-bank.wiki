@@ -4,6 +4,18 @@
 
 En MariaDB se almacenara la base de datos de la bolsa de trabajo y PHP nos permite programar en el backend, es decir trabajar en el servidor. 
 
+**Opciones de descarga**
+1) Mediante ZIP. 
+Descomprime los archivos ZIP.
+
+Mete la carpeta descomprimida en la carpeta htdocs del XAMPP.
+
+
+
+
+
+
+
 
 
 
