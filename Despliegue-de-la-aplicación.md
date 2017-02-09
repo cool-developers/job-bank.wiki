@@ -8,7 +8,7 @@ En MariaDB se almacenara la base de datos de la bolsa de trabajo y PHP nos permi
 
 * Mediante ZIP. 
 
-1. Descomprime los archivos ZIP.
+1. Descomprime el archivo ZIP en una carpeta (click derecho, extraer en ...) y cambiar el nombre de la carpeta a job-bank, o darle otro nombre pero tener en cuenta ese nombre para los siguientes pasos. 
 2. Mete la carpeta descomprimida en la carpeta htdocs del XAMPP.
 3. Abra en el navegador [phpmyadmin](http://localhost/phpmyadmin/) (localhost/phpmyadmin)
 4. Crea una base de datos con el nombre **jobankdb** y crea un usuario con todos los permisos para está, cuyo nombre es **cooldeveloper** y cuya contraseña es **cooldeveloper**
