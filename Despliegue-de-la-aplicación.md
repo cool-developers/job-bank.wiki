@@ -10,6 +10,7 @@ En MariaDB se almacenara la base de datos de la bolsa de trabajo y PHP nos permi
 
 1. Descomprime los archivos ZIP.
 2. Mete la carpeta descomprimida en la carpeta htdocs del XAMPP.
+3. En el navegador introduce 
 
 
 
